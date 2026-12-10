@@ -1,47 +1,371 @@
 <!doctype html>
-<html lang="zh-CN" translate="no" class="notranslate">
+<html lang="en" translate="no" class="notranslate">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#6967F5">
 <meta name="google" content="notranslate">
-<title>限时福利 · AhaBrain 灵光大脑</title>
-<meta name="description" content="分享真实的灵光大脑游玩体验，申请一年 Pro。查看参与方式、Apple 官方兑换码与兑换说明。">
+<title>Creator Reward · AhaBrain</title>
+<meta name="description" content="Share a genuine AhaBrain experience and apply for one year of Pro. Read the conditions, official Apple offer-code details and redemption instructions.">
 <link rel="icon" href="assets/ahabrain-app-icon.png">
 <style>
 :root{color-scheme:light;--ink:#282744;--muted:#6d6c82;--purple:#6967f5;--line:#e6e3f2}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans",sans-serif;background:radial-gradient(ellipse at 10% 0%,#e8e7ff,transparent 58%),radial-gradient(ellipse at 100% 80%,#e5f7f0,transparent 60%),#faf9fd}
-a{color:var(--purple);text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #4946d1;outline-offset:5px}
-.wrap{width:min(760px,100% - 40px);margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0}.brand{display:flex;gap:10px;align-items:center;color:var(--ink);text-decoration:none;font-weight:750}.brand img{width:42px;height:42px;border-radius:12px}.languages{display:flex;gap:6px}.languages button{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:24px;padding:5px 12px;color:var(--muted);background:#ffffffb8;cursor:pointer}.languages button[aria-pressed=true]{color:white;background:var(--purple);border-color:var(--purple)}
-.hero{padding:42px 0 24px}.tag{display:inline-block;font-size:13px;font-weight:650;color:#5f5cbb;background:#efedff;border:1px solid #dedaf9;border-radius:30px;padding:4px 12px}h1{font-size:clamp(29px,5vw,43px);line-height:1.28;letter-spacing:-.03em;margin:19px 0 16px}h2{font-size:21px;margin:0 0 14px}h3{font-size:17px;margin:0 0 5px}p{margin:0 0 14px}.intro{font-size:18px;color:var(--muted)}.card{padding:28px;margin:18px 0;background:#ffffffdf;border:1px solid var(--line);border-radius:25px;box-shadow:0 7px 28px #5e588907}.step{display:flex;gap:15px;margin-top:22px}.number{flex:0 0 32px;width:32px;height:32px;border-radius:12px;background:#eeedff;color:var(--purple);text-align:center;line-height:32px;font-weight:750}.muted{color:var(--muted);font-size:14px}.button{display:inline-block;background:var(--purple);color:white;padding:11px 22px;border-radius:16px;text-decoration:none;font-weight:650}.email{font-weight:650;overflow-wrap:anywhere}ul{padding-left:22px;margin:0}li{margin:8px 0}.reward{background:linear-gradient(120deg,#f0eeff,#effaf5)}.reward strong{font-size:28px;color:#5653c9}footer{padding:20px 0 42px;font-size:13px;color:var(--muted)}footer a{margin-right:16px}[hidden]{display:none!important}@media(max-width:440px){.wrap{width:calc(100% - 30px)}.card{padding:22px}.hero{padding-top:27px}.brand{font-size:14px}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo","Noto Sans",sans-serif;background:radial-gradient(ellipse at 10% 0%,#e8e7ff,transparent 58%),radial-gradient(ellipse at 100% 80%,#e5f7f0,transparent 60%),#faf9fd}
+::selection{background:#dcd9ff;color:var(--ink)}
+a{color:var(--purple);text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:3px solid #4946d1;outline-offset:4px}
+.wrap{width:min(760px,100% - 40px);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:24px 0}
+.brand{display:flex;gap:10px;align-items:center;min-width:0;color:var(--ink);text-decoration:none;font-weight:750}
+.brand span{overflow-wrap:anywhere}
+.brand img{flex:none;width:42px;height:42px;border-radius:12px}
+.languages{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;min-width:0}
+.languages button{font:inherit;font-size:13px;line-height:1.3;min-height:40px;border:1px solid var(--line);border-radius:24px;padding:7px 12px;color:var(--muted);background:#ffffffb8;cursor:pointer;white-space:nowrap}
+.languages button:hover{border-color:#b7b2ee;color:#4f4baf}
+.languages button[aria-pressed=true]{color:white;background:var(--purple);border-color:var(--purple)}
+.hero{padding:42px 0 24px}
+.tag{display:inline-block;font-size:13px;font-weight:650;color:#5f5cbb;background:#efedff;border:1px solid #dedaf9;border-radius:30px;padding:4px 12px}
+h1{font-size:clamp(29px,5vw,43px);line-height:1.28;letter-spacing:-.03em;margin:19px 0 16px;overflow-wrap:break-word}
+.hero-line{display:block}
+h2{font-size:21px;margin:0 0 14px;overflow-wrap:break-word}
+h3{font-size:17px;margin:0 0 5px}
+p{margin:0 0 14px}
+p,li{overflow-wrap:break-word}
+.intro{font-size:18px;color:var(--muted)}
+.card{padding:28px;margin:18px 0;background:#ffffffdf;border:1px solid var(--line);border-radius:25px;box-shadow:0 7px 28px #5e588907}
+.step{display:flex;gap:15px;margin-top:22px}
+.step>div{min-width:0}
+.number{flex:0 0 32px;width:32px;height:32px;border-radius:12px;background:#eeedff;color:var(--purple);text-align:center;line-height:32px;font-weight:750}
+.muted{color:var(--muted);font-size:14px}
+.ideas-note{margin-top:16px}
+.button{display:inline-block;max-width:100%;background:var(--purple);color:white;padding:11px 22px;border-radius:16px;text-decoration:none;font-weight:650;text-align:center;overflow-wrap:anywhere}
+.contact{font-weight:650;overflow-wrap:anywhere}
+ul{padding-inline-start:22px;margin:0}
+li{margin:8px 0}
+.reward{background:linear-gradient(120deg,#f0eeff,#effaf5)}
+.reward strong{font-size:28px;color:#5653c9;overflow-wrap:break-word}
+footer{padding:20px 0 42px;font-size:13px;color:var(--muted)}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 16px}
+[hidden]{display:none!important}
+@media(max-width:640px){header{flex-wrap:wrap;align-items:flex-start}.languages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;flex-basis:100%;width:100%}.languages button{width:100%;min-height:42px;padding:7px 5px}}
+@media(max-width:440px){.wrap{width:calc(100% - 30px)}.card{padding:22px}.hero{padding-top:27px}.brand{font-size:14px}.step{gap:12px}}
 </style>
 </head>
-<body><div class="wrap">
-<header><a class="brand" href="./"><img src="assets/ahabrain-app-icon.png" alt=""><span>AhaBrain · 灵光大脑</span></a><nav class="languages" aria-label="Language"><button type="button" id="zh-button" aria-pressed="true">中文</button><button type="button" id="en-button" aria-pressed="false">English</button></nav></header>
-<main id="zh">
-<section class="hero"><span class="tag">限时福利 · 真实体验分享</span><h1>分享你的解谜时刻，<br>申请 1 年 Pro</h1><p class="intro">选一道喜欢的谜题，记录自己的玩法与感受。我们邀请早期用户分享真实体验，符合活动条件的内容可申请一年 Pro 官方兑换码。</p></section>
-<section class="card reward"><h2>可以获得什么？</h2><p><strong>1 年 AhaBrain Pro</strong></p><p>通过 Apple App Store Offer Code 领取，兑换后可使用一年 Pro 权益。本轮共 500 个名额，每位用户限领取一次，申请需人工核对。请在 2027 年 3 月 10 日前完成兑换。</p><p class="muted">提交申请不代表已获得兑换码。本轮适用于中国大陆以外的可用 App Store 地区。适用账户、有效期及权益起始时间以收到的兑换码和 Apple 兑换确认页面为准。</p></section>
-<section class="card"><h2>如何参与</h2>
-<div class="step"><span class="number">1</span><div><h3>发布一条真实体验</h3><p>在小红书、抖音、B 站、X、YouTube、Reddit、Instagram 或其他公开平台，分享你使用灵光大脑的截图、短视频、玩法心得或改进建议。</p></div></div>
-<div class="step"><span class="number">2</span><div><h3>把内容发给我们</h3><p>通过下方官方支持页面的联系渠道发送公开内容链接或截图，注明「灵光大脑福利申请」及发布平台。</p></div></div>
-<div class="step"><span class="number">3</span><div><h3>人工核对后领取</h3><p>核对内容展示了真实游玩体验、符合活动条件且仍有名额后，我们会邮件回复 Apple 官方兑换码与适用说明。</p></div></div>
-<div class="step"><span class="number">4</span><div><h3>在会员页兑换</h3><p>打开灵光大脑会员页，上滑至「专属权益」下方的「兑换会员」，在 Apple 系统窗口输入兑换码并确认。完成后返回 App 查看会员状态，必要时使用「恢复购买」。</p></div></div></section>
-<section class="card"><h2>可以分享些什么？</h2><ul><li>让你想通某一步的数独、数织或逻辑谜题。</li><li>彩水排序、七巧板和滑块的解题过程。</li><li>记忆挑战中的一次进步，或休息时间的几分钟玩法。</li><li>你喜欢的地方、遇到的问题，以及希望改进的细节。</li></ul><p class="muted" style="margin-top:16px">建议用几张截图或一段短视频配上自己的文字。没有粉丝数、点赞数或播放量门槛，也不要求固定话术或正面评价。</p></section>
-<section class="card"><h2>提交申请</h2><p class="email"><a href="support.html">AhaBrain 官方支持 / Official support</a></p><p>请附发布平台、内容链接或截图，以及接收兑换码的邮箱。截图请遮挡无关个人信息；无需提供密码、付款卡号或 Apple 登录信息。</p><a class="button" href="support.html">前往官方支持页</a></section>
-<section class="card"><h2>活动与兑换说明</h2><ul><li>参与完全自愿，不要求 App Store 评分、评论或好评。真实的批评和改进建议同样可以参与。</li><li>内容须为本人原创的真实使用体验；重复、搬运或虚假内容不适用。请遵守发布平台规则，按要求披露活动参与关系。</li><li>本轮为限量发放，名额用完或兑换期结束后即停止；开放状态与结束信息会在本页更新。兑换截止日为 2027 年 3 月 10 日，以 Apple 显示的时区和代码有效期为准。</li><li>兑换码通过 Apple 官方系统验证。兑换窗口关闭不代表兑换成功，请以 Apple 确认与 App 内会员状态为准。</li><li>本活动的一年免费权益到期后不自动续订。原有的其他付费订阅仍需在 Apple 账户的「订阅」中自行管理，最终以 Apple 兑换确认页面为准。</li><li>已购买的订阅不会因领取福利自动退款或取消，永久会员无需重复领取。</li><li>本活动由 AhaBrain 开发者组织，Apple 及发布平台未赞助或参与本活动。</li></ul></section>
+<body translate="no">
+<div class="wrap">
+<header>
+<a class="brand" href="./"><img src="assets/ahabrain-app-icon.png" alt="" width="42" height="42"><span data-i18n="brand">AhaBrain</span></a>
+<nav class="languages" id="language-switcher" aria-label="Choose language">
+<button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+<button type="button" data-language="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button>
+<button type="button" data-language="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體中文</button>
+<button type="button" data-language="ja" lang="ja" aria-pressed="false">日本語</button>
+<button type="button" data-language="ko" lang="ko" aria-pressed="false">한국어</button>
+</nav>
+</header>
+<main id="reward-content">
+<section class="hero">
+<span data-i18n="tag" class="tag">Limited-time reward · Genuine experiences</span>
+<h1><span data-i18n="heroLine1" class="hero-line">Share your puzzle moments.</span><span data-i18n="heroLine2" class="hero-line">Apply for 1 year of Pro.</span></h1>
+<p data-i18n="intro" class="intro">Show how you play AhaBrain and tell us what you think. Early users who share an eligible, genuine experience can apply for an official code for one year of Pro.</p>
+</section>
+<section class="card reward">
+<h2 data-i18n="rewardTitle">The reward</h2><p><strong data-i18n="rewardValue">1 year of AhaBrain Pro</strong></p><p data-i18n="rewardBody">Redeem an official Apple App Store offer code for one free year of Pro access. This batch has 500 codes, with one reward per person, subject to availability and manual review. Redeem by March 10, 2027.</p><p data-i18n="rewardNote" class="muted">An application does not guarantee a code. This offer is available in 174 supported App Store storefronts, excluding mainland China. Account eligibility, expiry and the start of access are determined by the code and Apple&#39;s redemption confirmation.</p>
+</section>
+<section class="card"><h2 data-i18n="stepsTitle">How to take part</h2><div class="step"><span class="number" aria-hidden="true">1</span><div><h3 data-i18n="step1Title">Share your real experience</h3><p data-i18n="step1Body">Post screenshots, a short video, a puzzle walkthrough, feedback or suggestions on Xiaohongshu, Douyin, TikTok, Bilibili, X, YouTube, Reddit, Instagram or another public platform.</p></div></div><div class="step"><span class="number" aria-hidden="true">2</span><div><h3 data-i18n="step2Title">Send us your post</h3><p data-i18n="step2Body">Use the contact channel on our official support page to send the public link or screenshots. Include “AhaBrain Creator Reward” and the platform name.</p></div></div><div class="step"><span class="number" aria-hidden="true">3</span><div><h3 data-i18n="step3Title">Receive a code after review</h3><p data-i18n="step3Body">If your post shows genuine use, meets the activity conditions and codes remain available, we will reply by email with an official Apple offer code and its terms.</p></div></div><div class="step"><span class="number" aria-hidden="true">4</span><div><h3 data-i18n="step4Title">Redeem on the membership page</h3><p data-i18n="step4Body">On AhaBrain&#39;s membership page, scroll below Exclusive benefits to Redeem membership. Enter the code in Apple&#39;s system window and confirm. Return to the app to check your membership; use Restore purchases if needed.</p></div></div></section>
+<section class="card"><h2 data-i18n="ideasTitle">Ideas for your post</h2><ul><li data-i18n="idea1">A Sudoku, Nonogram or logic puzzle that gave you an “aha!” moment.</li><li data-i18n="idea2">Your approach to Water Sort, tangrams or a sliding block puzzle.</li><li data-i18n="idea3">A memory challenge or your favorite game for a short break.</li><li data-i18n="idea4">What you enjoy, problems you found and ideas for improvement.</li></ul><p data-i18n="ideasNote" class="muted ideas-note">A few screenshots or a short video with your own words can help. There are no follower, like or view requirements. Positive feedback and scripted wording are not required.</p></section>
+<section class="card">
+<h2 data-i18n="submitTitle">Submit your application</h2><p class="contact"><a data-i18n="supportLabel" href="support.html">AhaBrain official support</a></p><p data-i18n="submitBody">Include the platform, a public link or screenshots, and the email address where you want to receive the code. Remove unrelated personal information from screenshots. Do not send passwords, payment card details or Apple login information.</p><a data-i18n="submitButton" class="button" href="support.html">Open official support</a>
+</section>
+<section class="card"><h2 data-i18n="termsTitle">Activity and redemption terms</h2><ul><li data-i18n="term1">Participation is voluntary. No App Store rating, review or positive feedback is required. Honest criticism and suggestions are welcome.</li><li data-i18n="term2">Posts must be original and show real use. Copied, duplicated or fabricated content is not eligible. Follow the platform&#39;s rules and disclose your participation where required.</li><li data-i18n="term3">This batch closes when codes run out or the redemption period ends. Activity status and closure information will be updated here. The redemption deadline is March 10, 2027, subject to the time zone and code expiry shown by Apple.</li><li data-i18n="term4">Apple verifies codes. Closing the redemption window does not confirm success; check Apple&#39;s confirmation and your in-app membership status.</li><li data-i18n="term5">This one-year free offer does not automatically renew when it ends. Manage any existing paid subscriptions separately in your Apple Account&#39;s Subscriptions. Apple&#39;s redemption confirmation is authoritative.</li><li data-i18n="term6">An existing subscription is not automatically canceled or refunded when you receive this reward. Lifetime members do not need to claim it.</li><li data-i18n="term7">This activity is organized by the AhaBrain developer. Apple and the publishing platforms do not sponsor or participate in it.</li></ul></section>
 </main>
-<main id="en" hidden>
-<section class="hero"><span class="tag">Limited-time creator reward</span><h1>Share your puzzle moments.<br>Apply for 1 year of Pro.</h1><p class="intro">Show how you play AhaBrain and tell us what you think. Early users who share an eligible, genuine experience can apply for an official code for one year of Pro.</p></section>
-<section class="card reward"><h2>The reward</h2><p><strong>1 year of AhaBrain Pro</strong></p><p>Redeem an Apple App Store offer code for a year of Pro access. This batch has 500 codes, with one reward per person, subject to availability and manual review. Redeem by March 10, 2027.</p><p class="muted">An application does not guarantee a code. This offer is available in supported App Store regions outside mainland China. Account eligibility, expiry and the start of access are determined by the code and Apple's redemption confirmation.</p></section>
-<section class="card"><h2>How to take part</h2>
-<div class="step"><span class="number">1</span><div><h3>Share your real experience</h3><p>Post screenshots, a short video, a puzzle walkthrough, feedback or suggestions on Xiaohongshu, TikTok, Bilibili, X, YouTube, Reddit, Instagram or another public platform.</p></div></div>
-<div class="step"><span class="number">2</span><div><h3>Email your post</h3><p>Use the contact channel on our official support page to send the public link or screenshots. Include “AhaBrain Creator Reward” and the platform name.</p></div></div>
-<div class="step"><span class="number">3</span><div><h3>Receive a code after review</h3><p>If your post shows genuine use, meets the activity conditions and codes remain available, we will reply by email with an official Apple offer code and its terms.</p></div></div>
-<div class="step"><span class="number">4</span><div><h3>Redeem in the membership page</h3><p>In AhaBrain's membership page, scroll below Exclusive benefits to Redeem membership. Enter the code in Apple's system window and confirm. Return to the app to check your membership; use Restore purchases if needed.</p></div></div></section>
-<section class="card"><h2>Ideas for your post</h2><ul><li>A Sudoku, Nonogram or logic puzzle that gave you an “aha!” moment.</li><li>Your approach to Water Sort, tangrams or a sliding block puzzle.</li><li>A memory challenge or your favorite game for a short break.</li><li>What you enjoy, problems you found and ideas for improvement.</li></ul><p class="muted" style="margin-top:16px">A few screenshots or a short video with your own words can help. There are no follower, like or view requirements. Positive reviews and scripted wording are not required.</p></section>
-<section class="card"><h2>Submit your application</h2><p class="email"><a href="support.html">AhaBrain 官方支持 / Official support</a></p><p>Include the platform, a public link or screenshots, and the email address where you want to receive the code. Remove unrelated personal information from screenshots. Do not send passwords, payment card details or Apple login information.</p><a class="button" href="support.html">Open official support</a></section>
-<section class="card"><h2>Activity and redemption terms</h2><ul><li>Participation is voluntary. No App Store rating, review or positive feedback is required. Honest criticism and suggestions are welcome.</li><li>Posts must be original and show real use. Copied, duplicated or fabricated content is not eligible. Follow the platform's rules and disclose your participation where required.</li><li>This batch closes when codes run out or the redemption period ends. Activity status will be updated here. The redemption deadline is March 10, 2027, subject to the time zone and code expiry shown by Apple.</li><li>Apple verifies codes. Closing the redemption window does not confirm success; check Apple's confirmation and your in-app membership status.</li><li>This one-year free offer does not automatically renew when it ends. Manage any existing paid subscriptions separately in your Apple Account's Subscriptions. Apple's redemption confirmation is authoritative.</li><li>An existing subscription is not automatically canceled or refunded. Lifetime members do not need this reward.</li><li>This activity is organized by the AhaBrain developer. Apple and the publishing platforms do not sponsor or participate in it.</li></ul></section>
-</main>
-<footer><p>© 2026 AhaBrain · 灵光大脑</p><a href="support.html">帮助与支持 / Support</a><a href="privacy.html">隐私政策 / Privacy</a><a href="terms.html">使用条款 / Terms</a></footer>
-</div><script>
-(function(){function select(lang){var en=lang==='en';document.getElementById('zh').hidden=en;document.getElementById('en').hidden=!en;document.getElementById('zh-button').setAttribute('aria-pressed',String(!en));document.getElementById('en-button').setAttribute('aria-pressed',String(en));document.documentElement.lang=en?'en':'zh-CN';document.title=en?'Creator Reward · AhaBrain':'限时福利 · AhaBrain 灵光大脑'}var lang=new URLSearchParams(location.search).get('lang');select(lang==='en'?'en':'zh');document.getElementById('zh-button').addEventListener('click',function(){select('zh')});document.getElementById('en-button').addEventListener('click',function(){select('en')})})();
-</script></body></html>
+<footer><p data-i18n="footerCopyright">© 2026 AhaBrain</p><div class="footer-links"><a data-i18n="footerSupport" href="support.html">Help and support</a><a data-i18n="footerPrivacy" href="privacy.html">Privacy policy</a><a data-i18n="footerTerms" href="terms.html">Terms of use</a></div></footer>
+</div>
+<script>
+(function(){
+"use strict";
+const messages = {
+  "en": {
+    "brand": "AhaBrain",
+    "pageTitle": "Creator Reward · AhaBrain",
+    "metaDescription": "Share a genuine AhaBrain experience and apply for one year of Pro. Read the conditions, official Apple offer-code details and redemption instructions.",
+    "navLanguage": "Choose language",
+    "tag": "Limited-time reward · Genuine experiences",
+    "heroLine1": "Share your puzzle moments.",
+    "heroLine2": "Apply for 1 year of Pro.",
+    "intro": "Show how you play AhaBrain and tell us what you think. Early users who share an eligible, genuine experience can apply for an official code for one year of Pro.",
+    "rewardTitle": "The reward",
+    "rewardValue": "1 year of AhaBrain Pro",
+    "rewardBody": "Redeem an official Apple App Store offer code for one free year of Pro access. This batch has 500 codes, with one reward per person, subject to availability and manual review. Redeem by March 10, 2027.",
+    "rewardNote": "An application does not guarantee a code. This offer is available in 174 supported App Store storefronts, excluding mainland China. Account eligibility, expiry and the start of access are determined by the code and Apple's redemption confirmation.",
+    "stepsTitle": "How to take part",
+    "step1Title": "Share your real experience",
+    "step1Body": "Post screenshots, a short video, a puzzle walkthrough, feedback or suggestions on Xiaohongshu, Douyin, TikTok, Bilibili, X, YouTube, Reddit, Instagram or another public platform.",
+    "step2Title": "Send us your post",
+    "step2Body": "Use the contact channel on our official support page to send the public link or screenshots. Include “AhaBrain Creator Reward” and the platform name.",
+    "step3Title": "Receive a code after review",
+    "step3Body": "If your post shows genuine use, meets the activity conditions and codes remain available, we will reply by email with an official Apple offer code and its terms.",
+    "step4Title": "Redeem on the membership page",
+    "step4Body": "On AhaBrain's membership page, scroll below Exclusive benefits to Redeem membership. Enter the code in Apple's system window and confirm. Return to the app to check your membership; use Restore purchases if needed.",
+    "ideasTitle": "Ideas for your post",
+    "idea1": "A Sudoku, Nonogram or logic puzzle that gave you an “aha!” moment.",
+    "idea2": "Your approach to Water Sort, tangrams or a sliding block puzzle.",
+    "idea3": "A memory challenge or your favorite game for a short break.",
+    "idea4": "What you enjoy, problems you found and ideas for improvement.",
+    "ideasNote": "A few screenshots or a short video with your own words can help. There are no follower, like or view requirements. Positive feedback and scripted wording are not required.",
+    "submitTitle": "Submit your application",
+    "supportLabel": "AhaBrain official support",
+    "submitBody": "Include the platform, a public link or screenshots, and the email address where you want to receive the code. Remove unrelated personal information from screenshots. Do not send passwords, payment card details or Apple login information.",
+    "submitButton": "Open official support",
+    "termsTitle": "Activity and redemption terms",
+    "term1": "Participation is voluntary. No App Store rating, review or positive feedback is required. Honest criticism and suggestions are welcome.",
+    "term2": "Posts must be original and show real use. Copied, duplicated or fabricated content is not eligible. Follow the platform's rules and disclose your participation where required.",
+    "term3": "This batch closes when codes run out or the redemption period ends. Activity status and closure information will be updated here. The redemption deadline is March 10, 2027, subject to the time zone and code expiry shown by Apple.",
+    "term4": "Apple verifies codes. Closing the redemption window does not confirm success; check Apple's confirmation and your in-app membership status.",
+    "term5": "This one-year free offer does not automatically renew when it ends. Manage any existing paid subscriptions separately in your Apple Account's Subscriptions. Apple's redemption confirmation is authoritative.",
+    "term6": "An existing subscription is not automatically canceled or refunded when you receive this reward. Lifetime members do not need to claim it.",
+    "term7": "This activity is organized by the AhaBrain developer. Apple and the publishing platforms do not sponsor or participate in it.",
+    "footerCopyright": "© 2026 AhaBrain",
+    "footerSupport": "Help and support",
+    "footerPrivacy": "Privacy policy",
+    "footerTerms": "Terms of use"
+  },
+  "zh-Hans": {
+    "brand": "AhaBrain · 灵光大脑",
+    "pageTitle": "限时福利 · AhaBrain 灵光大脑",
+    "metaDescription": "分享真实的灵光大脑游玩体验，申请一年 Pro。查看参与条件、Apple 官方兑换码与兑换说明。",
+    "navLanguage": "选择语言",
+    "tag": "限时福利 · 真实体验分享",
+    "heroLine1": "分享你的解谜时刻，",
+    "heroLine2": "申请 1 年 Pro",
+    "intro": "选一道喜欢的谜题，记录自己的玩法与感受。我们邀请早期用户分享真实体验，符合活动条件的内容可申请一年 Pro 官方兑换码。",
+    "rewardTitle": "可以获得什么？",
+    "rewardValue": "1 年 AhaBrain Pro",
+    "rewardBody": "通过 Apple App Store 官方兑换码领取一年免费 Pro 权益。本轮共 500 个名额，每位用户限领取一次，申请需人工核对，并以剩余名额为准。请在 2027 年 3 月 10 日前完成兑换。",
+    "rewardNote": "提交申请不代表已获得兑换码。本轮适用于 174 个可用 App Store 地区，中国大陆除外。适用账户、有效期及权益起始时间以收到的兑换码和 Apple 兑换确认页面为准。",
+    "stepsTitle": "如何参与",
+    "step1Title": "发布一条真实体验",
+    "step1Body": "在小红书、抖音、TikTok、B 站、X、YouTube、Reddit、Instagram 或其他公开平台，分享你使用灵光大脑的截图、短视频、玩法心得或改进建议。",
+    "step2Title": "把内容发给我们",
+    "step2Body": "通过官方支持页面的联系渠道发送公开内容链接或截图，注明「灵光大脑福利申请」及发布平台。",
+    "step3Title": "人工核对后领取",
+    "step3Body": "核对内容展示了真实游玩体验、符合活动条件且仍有名额后，我们会邮件回复 Apple 官方兑换码与适用说明。",
+    "step4Title": "在会员页兑换",
+    "step4Body": "打开灵光大脑会员页，上滑至「专属权益」下方的「兑换会员」，在 Apple 系统窗口输入兑换码并确认。完成后返回 App 查看会员状态，必要时使用「恢复购买」。",
+    "ideasTitle": "可以分享些什么？",
+    "idea1": "让你想通某一步的数独、数织或逻辑谜题。",
+    "idea2": "彩水排序、七巧板和滑块的解题过程。",
+    "idea3": "记忆挑战中的一次进步，或休息时间的几分钟玩法。",
+    "idea4": "你喜欢的地方、遇到的问题，以及希望改进的细节。",
+    "ideasNote": "建议用几张截图或一段短视频配上自己的文字。没有粉丝数、点赞数或播放量门槛，也不要求固定话术或正面评价。",
+    "submitTitle": "提交申请",
+    "supportLabel": "AhaBrain 官方支持",
+    "submitBody": "请附发布平台、内容链接或截图，以及接收兑换码的邮箱。截图请遮挡无关个人信息；无需提供密码、付款卡号或 Apple 登录信息。",
+    "submitButton": "前往官方支持页",
+    "termsTitle": "活动与兑换说明",
+    "term1": "参与完全自愿，不要求 App Store 评分、评论或好评。真实的批评和改进建议同样可以参与。",
+    "term2": "内容须为本人原创的真实使用体验；重复、搬运或虚假内容不适用。请遵守发布平台规则，按要求披露活动参与关系。",
+    "term3": "本轮为限量发放，名额用完或兑换期结束后即停止；开放状态与结束信息会在本页更新。兑换截止日为 2027 年 3 月 10 日，以 Apple 显示的时区和代码有效期为准。",
+    "term4": "兑换码通过 Apple 官方系统验证。兑换窗口关闭不代表兑换成功，请以 Apple 确认与 App 内会员状态为准。",
+    "term5": "本活动的一年免费权益到期后不自动续订。原有的其他付费订阅仍需在 Apple 账户的「订阅」中自行管理，最终以 Apple 兑换确认页面为准。",
+    "term6": "已购买的订阅不会因领取福利自动退款或取消，永久会员无需重复领取。",
+    "term7": "本活动由 AhaBrain 开发者组织，Apple 及发布平台未赞助或参与本活动。",
+    "footerCopyright": "© 2026 AhaBrain · 灵光大脑",
+    "footerSupport": "帮助与支持",
+    "footerPrivacy": "隐私政策",
+    "footerTerms": "使用条款"
+  },
+  "zh-Hant": {
+    "brand": "AhaBrain · 靈光大腦",
+    "pageTitle": "限時福利 · AhaBrain 靈光大腦",
+    "metaDescription": "分享真實的靈光大腦遊玩體驗，申請一年 Pro。查看參與條件、Apple 官方兌換碼與兌換說明。",
+    "navLanguage": "選擇語言",
+    "tag": "限時福利 · 真實體驗分享",
+    "heroLine1": "分享你的解謎時刻，",
+    "heroLine2": "申請 1 年 Pro",
+    "intro": "選一道喜歡的謎題，記錄自己的玩法與感受。我們邀請早期使用者分享真實體驗，符合活動條件的內容可申請一年 Pro 官方兌換碼。",
+    "rewardTitle": "可以獲得什麼？",
+    "rewardValue": "1 年 AhaBrain Pro",
+    "rewardBody": "透過 Apple App Store 官方兌換碼領取一年免費 Pro 權益。本輪共 500 個名額，每位使用者限領取一次，申請需人工核對，並以剩餘名額為準。請於 2027 年 3 月 10 日前完成兌換。",
+    "rewardNote": "提交申請不代表已獲得兌換碼。本輪適用於 174 個可用 App Store 地區，中國大陸除外。適用帳號、有效期限及權益起始時間，以收到的兌換碼和 Apple 兌換確認頁面為準。",
+    "stepsTitle": "如何參與",
+    "step1Title": "發布一則真實體驗",
+    "step1Body": "在小紅書、抖音、TikTok、B 站、X、YouTube、Reddit、Instagram 或其他公開平台，分享你使用靈光大腦的截圖、短影片、玩法心得或改進建議。",
+    "step2Title": "把內容寄給我們",
+    "step2Body": "透過官方支援頁面的聯絡管道傳送公開內容連結或截圖，註明「靈光大腦福利申請」及發布平台。",
+    "step3Title": "人工核對後領取",
+    "step3Body": "核對內容呈現真實遊玩體驗、符合活動條件且仍有名額後，我們會以電子郵件回覆 Apple 官方兌換碼與適用說明。",
+    "step4Title": "在會員頁兌換",
+    "step4Body": "開啟靈光大腦會員頁，上滑至「專屬權益」下方的「兌換會員」，在 Apple 系統視窗輸入兌換碼並確認。完成後返回 App 查看會員狀態，必要時使用「恢復購買」。",
+    "ideasTitle": "可以分享些什麼？",
+    "idea1": "讓你想通某一步的數獨、數織或邏輯謎題。",
+    "idea2": "彩水排序、七巧板和滑塊的解題過程。",
+    "idea3": "記憶挑戰中的一次進步，或休息時間的幾分鐘玩法。",
+    "idea4": "你喜歡的地方、遇到的問題，以及希望改善的細節。",
+    "ideasNote": "建議用幾張截圖或一段短影片搭配自己的文字。沒有追蹤人數、按讚數或觀看次數門檻，也不要求固定說詞或正面評價。",
+    "submitTitle": "提交申請",
+    "supportLabel": "AhaBrain 官方支援",
+    "submitBody": "請附上發布平台、內容連結或截圖，以及接收兌換碼的電子郵件地址。截圖請遮蔽無關個人資訊；無需提供密碼、付款卡號或 Apple 登入資訊。",
+    "submitButton": "前往官方支援頁",
+    "termsTitle": "活動與兌換說明",
+    "term1": "參與完全自願，不要求 App Store 評分、評論或好評。真實的批評和改進建議同樣可以參與。",
+    "term2": "內容須為本人原創的真實使用體驗；重複、搬運或虛假內容不適用。請遵守發布平台規則，依要求揭露活動參與關係。",
+    "term3": "本輪為限量發放，名額用完或兌換期間結束後即停止；開放狀態與結束資訊會在本頁更新。兌換截止日為 2027 年 3 月 10 日，以 Apple 顯示的時區和代碼有效期限為準。",
+    "term4": "兌換碼透過 Apple 官方系統驗證。兌換視窗關閉不代表兌換成功，請以 Apple 確認與 App 內會員狀態為準。",
+    "term5": "本活動的一年免費權益到期後不會自動續訂。原有的其他付費訂閱仍需在 Apple 帳號的「訂閱」中自行管理，最終以 Apple 兌換確認頁面為準。",
+    "term6": "已購買的訂閱不會因領取福利而自動退款或取消，永久會員無需重複領取。",
+    "term7": "本活動由 AhaBrain 開發者主辦，Apple 及發布平台並未贊助或參與本活動。",
+    "footerCopyright": "© 2026 AhaBrain · 靈光大腦",
+    "footerSupport": "協助與支援",
+    "footerPrivacy": "隱私權政策",
+    "footerTerms": "使用條款"
+  },
+  "ja": {
+    "brand": "AhaBrain",
+    "pageTitle": "期間限定特典 · AhaBrain",
+    "metaDescription": "AhaBrainの実際のプレイ体験を共有して、Pro 1年分の特典に申し込めます。参加条件、Apple公式コード、引き換え方法をご確認ください。",
+    "navLanguage": "言語を選択",
+    "tag": "期間限定特典 · 実際の体験を共有",
+    "heroLine1": "パズルのひらめきを共有して、",
+    "heroLine2": "Pro 1年分に申し込もう。",
+    "intro": "AhaBrainの遊び方や率直な感想を紹介してください。条件を満たす実際の体験を共有した初期ユーザーは、Proを1年間利用できる公式コードに申し込めます。",
+    "rewardTitle": "特典の内容",
+    "rewardValue": "AhaBrain Proを1年間",
+    "rewardBody": "Apple App Storeの公式オファーコードを引き換えると、Proを1年間無料で利用できます。今回の配布は500件で、1人につき1回までです。申請内容は手動で確認し、残数の範囲で配布します。2027年3月10日までに引き換えてください。",
+    "rewardNote": "申請してもコードの提供が保証されるわけではありません。対象は中国本土を除く、利用可能な174のApp Store地域です。対象アカウント、有効期限、利用開始日は、受け取ったコードとAppleの引き換え確認画面に従います。",
+    "stepsTitle": "参加方法",
+    "step1Title": "実際の体験を投稿する",
+    "step1Body": "小紅書、抖音、TikTok、Bilibili、X、YouTube、Reddit、Instagramなどの公開プラットフォームで、プレイ画面、短い動画、パズルの解き方、感想や改善案を共有してください。",
+    "step2Title": "投稿を私たちに送る",
+    "step2Body": "公式サポートページに記載された連絡方法で、公開リンクまたはスクリーンショットを送ってください。「AhaBrain特典申請」と投稿先のプラットフォーム名を添えてください。",
+    "step3Title": "内容確認後にコードを受け取る",
+    "step3Body": "実際の利用体験であることと参加条件を確認し、コードが残っている場合、Apple公式コードと適用条件をメールでお送りします。",
+    "step4Title": "メンバーシップ画面で引き換える",
+    "step4Body": "AhaBrainのメンバーシップ画面で特典一覧の下までスクロールし、メンバーシップの引き換えを開きます。Appleのシステム画面にコードを入力して確認してください。その後アプリに戻って会員状態を確認し、必要に応じて購入の復元をお試しください。",
+    "ideasTitle": "投稿のアイデア",
+    "idea1": "解き方がひらめいたナンプレ、ノノグラム、ロジックパズル。",
+    "idea2": "色水ソート、タングラム、スライドパズルを解く過程。",
+    "idea3": "記憶の課題での小さな進歩や、休憩中のお気に入りの遊び方。",
+    "idea4": "気に入った点、見つけた問題、改善してほしいところ。",
+    "ideasNote": "数枚のスクリーンショットや短い動画に、自分の言葉を添えてみてください。フォロワー数、いいね数、再生数の条件はありません。決まった言い回しや肯定的な評価も必要ありません。",
+    "submitTitle": "申請を送る",
+    "supportLabel": "AhaBrain公式サポート",
+    "submitBody": "投稿先、公開リンクまたはスクリーンショット、コードを受け取るメールアドレスを添えてください。画像内の無関係な個人情報は隠してください。パスワード、決済カード情報、Appleのログイン情報は送らないでください。",
+    "submitButton": "公式サポートを開く",
+    "termsTitle": "参加・引き換え条件",
+    "term1": "参加は任意です。App Storeの評価、レビュー、好意的な感想は求めません。率直な批判や改善案も歓迎します。",
+    "term2": "投稿は本人による実際の使用体験に限ります。転載、重複、架空の内容は対象外です。投稿先のルールを守り、必要な場合は本活動への参加を明示してください。",
+    "term3": "コードがなくなるか引き換え期間が終了すると、今回の配布は終了します。受付状況と終了情報はこのページで更新します。引き換え期限は2027年3月10日で、Appleに表示されるタイムゾーンとコードの有効期限に従います。",
+    "term4": "コードはAppleの公式システムで検証されます。引き換え画面を閉じただけでは成功を確認できません。Appleの確認とアプリ内の会員状態をご確認ください。",
+    "term5": "この1年間の無料特典は終了後に自動更新されません。既存の有料サブスクリプションは、Apple Accountのサブスクリプションから別途管理してください。最終的にはAppleの引き換え確認画面に従います。",
+    "term6": "特典を受け取っても、既存のサブスクリプションが自動で解約・返金されることはありません。永久メンバーシップの利用者は受け取る必要がありません。",
+    "term7": "本活動はAhaBrainの開発者が主催します。Appleおよび投稿先のプラットフォームは協賛・参加していません。",
+    "footerCopyright": "© 2026 AhaBrain",
+    "footerSupport": "ヘルプとサポート",
+    "footerPrivacy": "プライバシーポリシー",
+    "footerTerms": "利用規約"
+  },
+  "ko": {
+    "brand": "AhaBrain",
+    "pageTitle": "기간 한정 혜택 · AhaBrain",
+    "metaDescription": "AhaBrain의 실제 플레이 경험을 공유하고 Pro 1년 혜택을 신청하세요. 참여 조건, Apple 공식 코드와 교환 방법을 확인할 수 있습니다.",
+    "navLanguage": "언어 선택",
+    "tag": "기간 한정 혜택 · 실제 경험 공유",
+    "heroLine1": "퍼즐을 풀어낸 순간을 공유하고,",
+    "heroLine2": "Pro 1년 혜택을 신청하세요.",
+    "intro": "AhaBrain을 어떻게 즐기는지, 어떤 점이 좋거나 아쉬웠는지 들려주세요. 실제 사용 경험을 공유하고 참여 조건을 충족한 초기 사용자는 Pro 1년 공식 코드를 신청할 수 있습니다.",
+    "rewardTitle": "받을 수 있는 혜택",
+    "rewardValue": "AhaBrain Pro 1년",
+    "rewardBody": "Apple App Store 공식 오퍼 코드를 교환하면 Pro를 1년간 무료로 이용할 수 있습니다. 이번 배포 수량은 500개이며 1인 1회로 제한됩니다. 신청 내용은 수동으로 확인하며 남은 수량에 따라 제공됩니다. 2027년 3월 10일까지 교환해 주세요.",
+    "rewardNote": "신청만으로 코드 제공이 보장되지는 않습니다. 중국 본토를 제외한 이용 가능한 App Store 174개 지역이 대상입니다. 계정 자격, 유효기간과 이용 시작일은 받은 코드 및 Apple 교환 확인 화면을 따릅니다.",
+    "stepsTitle": "참여 방법",
+    "step1Title": "실제 경험을 게시하세요",
+    "step1Body": "샤오홍슈, 더우인, TikTok, Bilibili, X, YouTube, Reddit, Instagram 등 공개 플랫폼에 플레이 화면, 짧은 영상, 퍼즐 풀이, 사용 소감이나 개선 제안을 공유해 주세요.",
+    "step2Title": "게시물을 보내 주세요",
+    "step2Body": "공식 지원 페이지의 연락 방법을 통해 공개 링크나 스크린샷을 보내 주세요. ‘AhaBrain 혜택 신청’과 게시 플랫폼 이름을 함께 적어 주세요.",
+    "step3Title": "내용 확인 후 코드를 받으세요",
+    "step3Body": "실제 이용 경험과 참여 조건을 확인한 뒤 코드가 남아 있으면, Apple 공식 코드와 적용 안내를 이메일로 보내 드립니다.",
+    "step4Title": "멤버십 화면에서 교환하세요",
+    "step4Body": "AhaBrain 멤버십 화면에서 전용 혜택 아래로 스크롤해 멤버십 교환을 여세요. Apple 시스템 화면에 코드를 입력하고 확인한 다음 앱으로 돌아와 멤버십 상태를 확인하세요. 필요한 경우 구매 복원을 이용할 수 있습니다.",
+    "ideasTitle": "이런 내용을 공유해 보세요",
+    "idea1": "풀이가 떠오른 스도쿠, 노노그램 또는 논리 퍼즐.",
+    "idea2": "물 정렬, 탱그램이나 슬라이딩 퍼즐을 풀어 가는 과정.",
+    "idea3": "기억력 도전에서의 작은 변화나 쉬는 시간에 즐기는 게임.",
+    "idea4": "마음에 드는 점, 발견한 문제, 개선되었으면 하는 부분.",
+    "ideasNote": "스크린샷 몇 장이나 짧은 영상에 자신의 글을 더해 보세요. 팔로워 수, 좋아요 수, 조회 수 조건은 없습니다. 정해진 문구나 긍정적인 평가도 요구하지 않습니다.",
+    "submitTitle": "신청하기",
+    "supportLabel": "AhaBrain 공식 지원",
+    "submitBody": "게시 플랫폼, 공개 링크나 스크린샷, 코드를 받을 이메일 주소를 보내 주세요. 이미지에서 관련 없는 개인정보는 가려 주세요. 비밀번호, 결제 카드 정보나 Apple 로그인 정보는 보내지 마세요.",
+    "submitButton": "공식 지원 페이지 열기",
+    "termsTitle": "참여 및 코드 교환 안내",
+    "term1": "참여는 자율입니다. App Store 별점, 리뷰나 긍정적인 평가는 요구하지 않습니다. 솔직한 비판과 개선 제안도 참여할 수 있습니다.",
+    "term2": "직접 작성한 실제 이용 경험이어야 합니다. 복사, 중복 또는 허위 콘텐츠는 대상에서 제외됩니다. 게시 플랫폼의 규칙을 지키고 필요한 경우 활동 참여 사실을 밝혀 주세요.",
+    "term3": "코드가 소진되거나 교환 기간이 끝나면 이번 배포는 종료됩니다. 진행 상태와 종료 안내는 이 페이지에 업데이트됩니다. 교환 마감일은 2027년 3월 10일이며, Apple에 표시되는 시간대와 코드 유효기간을 따릅니다.",
+    "term4": "코드는 Apple 공식 시스템에서 확인됩니다. 교환 화면을 닫았다고 교환이 완료된 것은 아닙니다. Apple의 확인과 앱 내 멤버십 상태를 확인해 주세요.",
+    "term5": "이 1년 무료 혜택은 종료 후 자동 갱신되지 않습니다. 기존 유료 구독은 Apple 계정의 구독 메뉴에서 별도로 관리해야 합니다. 최종 조건은 Apple 교환 확인 화면을 따릅니다.",
+    "term6": "혜택을 받아도 기존 구독이 자동으로 취소되거나 환불되지 않습니다. 평생 멤버십 이용자는 이 혜택을 받을 필요가 없습니다.",
+    "term7": "이 활동은 AhaBrain 개발자가 운영합니다. Apple 및 게시 플랫폼은 후원하거나 활동에 참여하지 않습니다.",
+    "footerCopyright": "© 2026 AhaBrain",
+    "footerSupport": "도움말 및 지원",
+    "footerPrivacy": "개인정보 처리방침",
+    "footerTerms": "이용약관"
+  }
+};
+const supported = ["en","zh-Hans","zh-Hant","ja","ko"];
+const aliases = {
+"en":"en","en-us":"en","en-gb":"en",
+"zh":"zh-Hans","zh-hans":"zh-Hans","zh-cn":"zh-Hans","zh-sg":"zh-Hans",
+"zh-hant":"zh-Hant","zh-tw":"zh-Hant","zh-hk":"zh-Hant","zh-mo":"zh-Hant",
+"ja":"ja","ja-jp":"ja","ko":"ko","ko-kr":"ko"
+};
+function canonicalLanguage(value){
+if(typeof value!=="string")return null;
+const key=value.trim().replace(/_/g,"-").toLowerCase();
+if(Object.prototype.hasOwnProperty.call(aliases,key))return aliases[key];
+if(/^zh-hant(?:-|$)/.test(key))return "zh-Hant";
+if(/^zh-hans(?:-|$)/.test(key))return "zh-Hans";
+return null;
+}
+function browserLanguage(value){
+const direct=canonicalLanguage(value);
+if(direct)return direct;
+const key=String(value||"").replace(/_/g,"-").toLowerCase();
+if(/^en(?:-|$)/.test(key))return "en";
+if(/^zh-(?:tw|hk|mo)(?:-|$)/.test(key))return "zh-Hant";
+if(/^zh(?:-|$)/.test(key))return "zh-Hans";
+if(/^ja(?:-|$)/.test(key))return "ja";
+if(/^ko(?:-|$)/.test(key))return "ko";
+return null;
+}
+function initialLanguage(){
+const params=new URLSearchParams(window.location.search);
+if(params.has("lang"))return canonicalLanguage(params.get("lang"))||"en";
+const languages=Array.isArray(navigator.languages)&&navigator.languages.length?navigator.languages:[navigator.language];
+for(const value of languages){const matched=browserLanguage(value);if(matched)return matched;}
+return "en";
+}
+const textTargets=document.querySelectorAll("[data-i18n]");
+const languageButtons=document.querySelectorAll("[data-language]");
+function select(language,updateURL){
+const selected=supported.includes(language)?language:"en";
+const copy=messages[selected];
+textTargets.forEach(function(element){element.textContent=copy[element.getAttribute("data-i18n")];});
+document.documentElement.lang=selected;
+document.getElementById("reward-content").setAttribute("lang",selected);
+document.getElementById("language-switcher").setAttribute("aria-label",copy.navLanguage);
+document.querySelector('meta[name="description"]').setAttribute("content",copy.metaDescription);
+document.title=copy.pageTitle;
+languageButtons.forEach(function(button){button.setAttribute("aria-pressed",String(button.getAttribute("data-language")===selected));});
+if(updateURL){
+const url=new URL(window.location.href);
+url.searchParams.set("lang",selected);
+window.history.replaceState(null,"",url.toString());
+}
+}
+languageButtons.forEach(function(button){button.addEventListener("click",function(){select(button.getAttribute("data-language"),true);});});
+select(initialLanguage(),false);
+})();
+</script>
+</body>
+</html>
